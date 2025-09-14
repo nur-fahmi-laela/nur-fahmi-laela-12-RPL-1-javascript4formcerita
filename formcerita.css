@@ -1,0 +1,85 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fefcfb;
+  color: #333;
+  text-align: center;
+  padding: 30px;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #a78bfa;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+#formCerita {
+  background: #ffe4e6; /* pastel pink */
+  padding: 20px;
+  border-radius: 16px;
+  width: 80%;
+  max-width: 500px;
+  margin: auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+#formCerita:hover {
+  transform: scale(1.01);
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+  color: #374151;
+  text-align: left;
+}
+
+input, textarea {
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 2px solid #fbcfe8;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+input:focus, textarea:focus {
+  border-color: #a78bfa;
+  background: #faf5ff;
+}
+
+button {
+  background: #a7f3d0; /* pastel green */
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #6ee7b7;
+  transform: translateY(-2px);
+}
+
+#ceritaBox {
+  margin-top: 30px;
+  padding: 25px;
+  background: #fef9c3; /* pastel yellow */
+  border-radius: 16px;
+  width: 80%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+#ceritaBox h2 {
+  color: #60a5fa; /* pastel blue */
+  margin-bottom: 15px;
+}
+
